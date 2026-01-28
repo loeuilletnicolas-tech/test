@@ -4,40 +4,62 @@
 
 ## Project Overview
 
-This is a newly initialized repository. Update this section with:
-- Project name and description
-- Primary purpose and goals
-- Target users/audience
+**Repository**: `test`
+**Status**: Newly initialized - ready for development
+**Created**: 2026-01-28
+
+This is a freshly initialized repository awaiting project setup. The repository currently contains only this CLAUDE.md file as a foundation for AI assistant guidance.
+
+### Getting Started
+
+When beginning development on this repository:
+1. Define the project purpose and scope
+2. Choose the tech stack (language, framework, tools)
+3. Set up the initial project structure
+4. Configure development tooling (linting, formatting, testing)
+5. Update this CLAUDE.md file to reflect the chosen stack
 
 ## Repository Structure
 
 ```
 .
-├── CLAUDE.md          # AI assistant guidelines (this file)
-└── (add directories as project grows)
+├── .git/              # Git version control
+└── CLAUDE.md          # AI assistant guidelines (this file)
 ```
 
-<!-- Update this structure as the project develops -->
+### Recommended Structure (to be created)
+
+```
+.
+├── src/               # Source code
+│   ├── components/    # UI components (if applicable)
+│   ├── lib/           # Shared utilities
+│   └── index.*        # Entry point
+├── tests/             # Test files
+├── docs/              # Documentation
+├── scripts/           # Build and utility scripts
+├── .gitignore         # Git ignore rules
+├── README.md          # Project documentation
+├── CLAUDE.md          # AI assistant guidelines
+└── [config files]     # package.json, tsconfig.json, etc.
+```
 
 ## Tech Stack
 
-<!-- Document technologies as they are added -->
-- **Language**: (e.g., TypeScript, Python, Go)
-- **Framework**: (e.g., React, Express, Django)
-- **Database**: (if applicable)
-- **Testing**: (e.g., Jest, pytest, go test)
-- **Build Tools**: (e.g., npm, webpack, make)
+**Current**: Not yet configured
+
+### To Be Determined
+- **Language**: TypeScript, Python, Go, Rust, etc.
+- **Framework**: Based on project requirements
+- **Database**: If data persistence is needed
+- **Testing**: Jest, pytest, go test, etc.
+- **Build Tools**: npm, pip, make, cargo, etc.
 
 ## Development Setup
 
 ### Prerequisites
 
-<!-- List required software and versions -->
-```bash
-# Example:
-# node >= 18.0.0
-# npm >= 9.0.0
-```
+To be defined based on chosen tech stack.
 
 ### Installation
 
@@ -46,137 +68,151 @@ This is a newly initialized repository. Update this section with:
 git clone <repository-url>
 cd test
 
-# Install dependencies (update based on project type)
-# npm install
-# pip install -r requirements.txt
-# go mod download
-```
-
-### Running Locally
-
-```bash
-# Add commands to start the development server
+# Further steps depend on the chosen tech stack
 ```
 
 ## Common Commands
 
 | Command | Description |
 |---------|-------------|
-| `npm install` | Install dependencies |
-| `npm run dev` | Start development server |
-| `npm run build` | Build for production |
-| `npm test` | Run tests |
-| `npm run lint` | Run linter |
+| `git status` | Check current repository state |
+| `git log --oneline` | View commit history |
+| `git branch -a` | List all branches |
 
-<!-- Update this table based on actual project scripts -->
+*Additional commands will be added as the project develops.*
 
 ## Code Conventions
 
 ### File Naming
-- Use kebab-case for file names (e.g., `my-component.ts`)
-- Use PascalCase for component files (e.g., `MyComponent.tsx`)
-- Test files should be named `*.test.ts` or `*.spec.ts`
+- **kebab-case**: For general files (`my-component.ts`, `user-service.py`)
+- **PascalCase**: For class/component files (`MyComponent.tsx`, `UserModel.py`)
+- **snake_case**: Alternative for Python modules (`my_module.py`)
+- **Test files**: `*.test.*`, `*.spec.*`, or `test_*.py`
 
 ### Code Style
-- Follow the project's linter configuration
-- Use meaningful variable and function names
-- Keep functions small and focused
-- Add comments for complex logic only
+- Follow the project's linter configuration (to be set up)
+- Use meaningful, descriptive variable and function names
+- Keep functions small and focused (single responsibility)
+- Add comments only for complex or non-obvious logic
+- Prefer explicit over implicit code
 
 ### Git Commit Messages
-- Use conventional commits format: `type(scope): description`
-- Types: `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`
-- Keep messages concise but descriptive
-- Reference issue numbers when applicable
+
+Use conventional commits format:
+```
+type(scope): description
+
+[optional body]
+
+[optional footer]
+```
+
+**Types**:
+- `feat`: New feature
+- `fix`: Bug fix
+- `docs`: Documentation changes
+- `style`: Code formatting (no logic changes)
+- `refactor`: Code restructuring (no behavior changes)
+- `test`: Adding or updating tests
+- `chore`: Maintenance tasks
+
+**Examples**:
+```
+feat(auth): add user login functionality
+fix(api): handle null response from external service
+docs: update README with setup instructions
+refactor(utils): extract date formatting to separate module
+```
 
 ## Testing Guidelines
 
-### Running Tests
-```bash
-# Run all tests
-npm test
+### Principles
+- Write tests for all new features and bug fixes
+- Aim for meaningful coverage, not just high percentages
+- Use descriptive test names that explain the expected behavior
+- Follow the AAA pattern (Arrange, Act, Assert)
 
-# Run tests in watch mode
-npm test -- --watch
-
-# Run specific test file
-npm test -- path/to/test.ts
+### Test Organization
 ```
-
-### Writing Tests
-- Write tests for all new features
-- Maintain test coverage above threshold
-- Use descriptive test names
-- Follow AAA pattern (Arrange, Act, Assert)
+tests/
+├── unit/          # Unit tests for individual functions/classes
+├── integration/   # Integration tests for combined components
+└── e2e/           # End-to-end tests (if applicable)
+```
 
 ## Architecture Decisions
 
-<!-- Document key architectural decisions as they are made -->
-
 ### Decision Log
+
 | Date | Decision | Rationale |
 |------|----------|-----------|
-| YYYY-MM-DD | Initial project setup | Starting point for development |
+| 2026-01-28 | Initialize repository with CLAUDE.md | Establish AI assistant guidelines from the start |
+
+*Document major architectural decisions here as the project evolves.*
 
 ## Key Files Reference
 
-<!-- Add important files and their purposes as the project grows -->
-
 | File | Purpose |
 |------|---------|
-| `CLAUDE.md` | AI assistant guidelines |
-| `README.md` | Project documentation |
-| `package.json` | Dependencies and scripts |
+| `CLAUDE.md` | AI assistant guidelines and codebase documentation |
+| `README.md` | Project overview and user documentation (to create) |
+| `.gitignore` | Files to exclude from version control (to create) |
 
 ## AI Assistant Guidelines
 
-### When Working on This Codebase
+### Best Practices
 
-1. **Read before writing**: Always read existing files before making changes
-2. **Follow existing patterns**: Match the code style already present
-3. **Keep changes focused**: Only modify what's necessary for the task
-4. **Test your changes**: Run tests after making changes
-5. **Commit frequently**: Make small, logical commits
+1. **Read before writing**: Always read existing files before making changes to understand context and patterns
+2. **Follow existing patterns**: Match the code style, naming conventions, and architecture already present
+3. **Keep changes focused**: Only modify what's necessary for the task at hand
+4. **Test your changes**: Run tests after making changes; don't break existing functionality
+5. **Commit atomically**: Make small, logical commits that can be reviewed and reverted independently
+6. **Update documentation**: Keep CLAUDE.md and other docs current with significant changes
 
 ### Things to Avoid
-- Don't introduce new dependencies without discussion
-- Don't change code formatting unrelated to the task
-- Don't remove comments or documentation
-- Don't skip tests or disable linting rules
 
-### Helpful Commands for AI Assistants
+- **Don't add unnecessary dependencies**: Discuss new dependencies before adding them
+- **Don't change unrelated code**: Avoid reformatting or refactoring code outside the task scope
+- **Don't remove documentation**: Preserve comments, docstrings, and documentation
+- **Don't skip tests**: Always run the test suite before committing
+- **Don't disable safety checks**: Keep linting rules and type checking enabled
+- **Don't over-engineer**: Build for current requirements, not hypothetical futures
 
-```bash
-# Find files by pattern
-find . -name "*.ts" -type f
+### When Starting Work
 
-# Search for text in files
-grep -r "searchTerm" --include="*.ts"
+1. Check `git status` to understand the current state
+2. Read relevant files to understand the codebase
+3. Plan changes before implementing
+4. Make incremental progress with frequent commits
+5. Verify changes work as expected
 
-# Check git status
-git status
+### Code Quality Checklist
 
-# View recent commits
-git log --oneline -10
-```
+Before committing changes, verify:
+- [ ] Code follows project conventions
+- [ ] No linting errors or warnings
+- [ ] All tests pass
+- [ ] No sensitive data (secrets, credentials) included
+- [ ] Changes are focused and minimal
+- [ ] Commit message follows conventional format
 
 ## Troubleshooting
 
 ### Common Issues
 
-<!-- Add common issues and solutions as they arise -->
-
 | Issue | Solution |
 |-------|----------|
-| Dependencies not installing | Delete node_modules and reinstall |
-| Tests failing | Check for pending migrations or seed data |
+| Git push rejected | Ensure you're on the correct branch and have latest changes |
+| Permission denied | Check file permissions and git credentials |
+| Merge conflicts | Carefully review conflicts and resolve manually |
+
+*Add project-specific issues as they arise.*
 
 ## Additional Resources
 
-<!-- Add links to relevant documentation -->
-- [Project Documentation](./docs/)
-- [Contributing Guide](./CONTRIBUTING.md)
-- [API Documentation](./docs/api.md)
+- [Git Documentation](https://git-scm.com/doc)
+- [Conventional Commits](https://www.conventionalcommits.org/)
+- [Keep a Changelog](https://keepachangelog.com/)
 
 ---
 
